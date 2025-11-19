@@ -1,5 +1,5 @@
 
-
+/* body styling */
 body {
     text-align: center;
     background-image: url("../img/fantastic_beasts_back.jpg");
@@ -8,13 +8,13 @@ body {
 
 
 }
-
+/* paragraphs styling */
 p {
     text-transform: uppercase;
     font-style: italic;
 }
-
-#first_p {
+/* first paragraph styling */
+#paragraph_inline {
     font-size: 24px;
     font-family: serif;
     font-weight: normal;
@@ -24,45 +24,49 @@ p {
     top: 75px;
     left: 500px;
 }
-#author {
+/* J.K Rowling styling in the first paragraph */
+#span_author {
     font-size: 36px;
 }
 
-
-#main {
+/*  Title positioning (which is nested inside div so I can easily move the whole title */
+#div_title {
     position: absolute;
     top: 400px;
     left: 900px;
 }
-#title {
+/* exactly title's paragraph styling */
+#paragraph_title {
     font-size: 10px;
     font-family: serif;
     font-weight: 700;
     color: #A4A9AD;
 }
-#title_1 {
+#paragraph_span1 {
     font-size:45px;
     padding-bottom: 0;
     margin-bottom: 0;
 }
 
-#title_2 {
+#paragraph_span2 {
     font-size: 83px;
     margin-top: 0;
     padding-top: 0;
 }
-#title_3 {
+#paragraph_span3 {
     position: relative;
     left: 100px;
 }
-#title_4 {
+#paragraph_span4 {
     position: relative;
     left: 100px;
 }
 p span span {
     font-size: 20px;
 }
-#date {
+
+
+#paragraph_date {
     font-family: serif;
     letter-spacing: 3px;
     font-weight: 700;
@@ -75,7 +79,7 @@ p span span {
 
 
 
-#second_p {
+#paragraph_credits {
     font-family: sans-serif;
     font-weight: 300;
     letter-spacing: 1px;
