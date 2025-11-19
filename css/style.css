@@ -1,0 +1,91 @@
+
+
+body {
+    text-align: center;
+    background-image: url("../img/fantastic_beasts_back.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+
+
+}
+
+p {
+    text-transform: uppercase;
+    font-style: italic;
+}
+
+#first_p {
+    font-size: 24px;
+    font-family: serif;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: #2F2B25;
+    position: absolute;
+    top: 75px;
+    left: 500px;
+}
+#author {
+    font-size: 36px;
+}
+
+
+#main {
+    position: absolute;
+    top: 400px;
+    left: 900px;
+}
+#title {
+    font-size: 10px;
+    font-family: serif;
+    font-weight: 700;
+    color: #A4A9AD;
+}
+#title_1 {
+    font-size:45px;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+#title_2 {
+    font-size: 83px;
+    margin-top: 0;
+    padding-top: 0;
+}
+#title_3 {
+    position: relative;
+    left: 100px;
+}
+#title_4 {
+    position: relative;
+    left: 100px;
+}
+p span span {
+    font-size: 20px;
+}
+#date {
+    font-family: serif;
+    letter-spacing: 3px;
+    font-weight: 700;
+    position: absolute;
+    top: 615px;
+    left: 1000px;
+    font-size: 60px;
+    color: #C69C6D;
+}
+
+
+
+#second_p {
+    font-family: sans-serif;
+    font-weight: 300;
+    letter-spacing: 1px;
+    font-size: 13px;
+    color: #8E9499;;
+    position: absolute;
+    left: 790px;
+    top: 740px;
+}
+
+.credits {
+    font-size: 26px;
+}
